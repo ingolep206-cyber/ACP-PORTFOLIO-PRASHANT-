@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRASHANT R | AI/ML Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+body::before{
+    content:'';
+    position:fixed;
+    width:200%;
+    height:200%;
+    background:
+    radial-gradient(circle,#00ffff22 1px,transparent 1px);
+    background-size:40px 40px;
+    animation:moveGrid 20s linear infinite;
+    z-index:-1;
+}
+
+@keyframes moveGrid{
+    from{transform:translate(0,0);}
+    to{transform:translate(-100px,-100px);}
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#00ffff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00ffff;
+}
+
+/* Hero Section */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    flex-direction:column;
+    padding:40px;
+}
+
+.hero h1{
+    font-size:70px;
+    background:linear-gradient(90deg,#00ffff,#00ff88);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero h2{
+    margin-top:10px;
+    font-size:28px;
+    color:#b0b0b0;
+}
+
+.hero p{
+    margin-top:20px;
+    max-width:700px;
+    line-height:1.8;
+    color:#d0d0d0;
+}
+
+.btn{
+    margin-top:30px;
+    padding:14px 30px;
+    background:#00ffff;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    box-shadow:0 0 20px #00ffff;
+    transform:translateY(-3px);
+}
+
+/* Sections */
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+    color:#00ffff;
+}
+
+/* About */
+.about{
+    background:rgba(255,255,255,0.03);
+    border-radius:20px;
+    padding:40px;
+    backdrop-filter:blur(10px);
+}
+
+/* Skills */
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.skill{
+    background:rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.3s;
+    border:1px solid #00ffff33;
+}
+
+.skill:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #00ffff55;
+}
+
+.skill h3{
+    color:#00ffff;
+    margin-bottom:10px;
+}
+
+/* Projects */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #00ff88;
+}
+
+.card h3{
+    color:#00ff88;
+    margin-bottom:10px;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#02040f;
+    color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">PRASHANT R</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>PRASHANT R</h1>
+    <h2>AI & Machine Learning Engineer</h2>
+
+    <p>
+        Passionate B.Tech student specializing in Artificial Intelligence
+        and Machine Learning. Dedicated to building intelligent systems,
+        solving real-world problems through data-driven solutions,
+        and exploring cutting-edge technologies in AI.
+    </p>
+
+    <a href="#contact" class="btn">Connect With Me</a>
+</section>
+
+<section id="about">
+    <h2 class="title">About Me</h2>
+
+    <div class="about">
+        <p>
+            Hello! I'm <b>PRASHANT R</b>, a B.Tech student pursuing a career
+            in Artificial Intelligence and Machine Learning.
+            I enjoy developing AI-powered applications, analyzing data,
+            and continuously learning new technologies.
+            My goal is to contribute to innovative solutions that create
+            real impact through technology.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="title">Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill">
+            <h3>Python</h3>
+            <p>Programming, Automation & AI Development</p>
+        </div>
+
+        <div class="skill">
+            <h3>Machine Learning</h3>
+            <p>Model Building & Prediction Systems</p>
+        </div>
+
+        <div class="skill">
+            <h3>Data Analysis</h3>
+            <p>Pandas, NumPy & Visualization</p>
+        </div>
+
+        <div class="skill">
+            <h3>Deep Learning</h3>
+            <p>Neural Networks & AI Models</p>
+        </div>
+
+        <div class="skill">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="skill">
+            <h3>Problem Solving</h3>
+            <p>Algorithms & Logical Thinking</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="title">Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>AI Chatbot</h3>
+            <p>
+                Developed an intelligent chatbot using NLP techniques
+                to automate user interactions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Prediction System</h3>
+            <p>
+                Built a machine learning model for predictive analytics
+                using real-world datasets.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Data Visualization Dashboard</h3>
+            <p>
+                Designed an interactive dashboard for analyzing
+                and visualizing data insights.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="title">Contact</h2>
+
+    <div class="contact">
+        <p>📧 Email: yourmail@example.com</p>
+        <p>💼 LinkedIn: linkedin.com/in/prashantr</p>
+        <p>💻 GitHub: github.com/prashantr</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 PRASHANT R | AI & ML Engineer Portfolio
+</footer>
+
+</body>
+</html>
